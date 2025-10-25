@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LGBT+ Spectrum Test</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css" />
+  <link 
+</head>
+<body>
+  <main class="container">
+    <section id="introSection" class="active">
+      <h1>LGBT+ Spectrum Test</h1>
+      <p>This test is a exploratory tool to help you reflect on your sexual orientation and gender identity. The results should not be taken too seriously as it is experimental page.</p>
+      <button id="startBtn">Start Test</button>
+    </section>
+    <section id="questionSection" class="inactive">
+      <p id="questionText"></p>
+      <div class="options">
+        <button class="optionBtn" data-value="yes">Yes</button>
+        <button class="optionBtn" data-value="no">No</button>
+        <button class="optionBtn" data-value="maybe">Maybe</button>
+        <button class="optionBtn" data-value="unsure">Unsure</button>
+      </div>
+    </section>
+    <section id="resultSection" class="inactive">
+  <h2>Your Result</h2>
+  <h3 id="dominantProfile"></h3>
+  <div id="resultBars"></div>
+  <button id="restartBtn">Try Again</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
